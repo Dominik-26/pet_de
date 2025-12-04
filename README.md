@@ -4,7 +4,7 @@
 
 ## 📊 Компании
 
-| Компания | Тип | Файл |
+| Компания | Стеки | Файл |
 |----------|------|------|
 | 🏦 **ОТП Банк** | SQL, Greenplum | [otp-bank.md](companies/otp-bank.md) |
 | 🏦 **СБЕР** | SQL, Python, Algorithms | [sber.md](companies/sber.md) |
