@@ -8,7 +8,7 @@
 
 ## 📖 Теория
 
-### Вопрос 1: Оптимизация запросов в Greenplum
+### Вопрос 1: Оптимизация запросов в Greenplum. Какие были объемы данных? Сколько времени выиграли?
 
 **Как оптимизировать:**
 1. Используй EXPLAIN ANALYZE для анализа плана
@@ -25,8 +25,9 @@ SELECT * FROM orders WHERE date > '2024-01-01';
 -- Выполняй ANALYZE для сбора статистики
 ANALYZE orders;
 ```
+### Вопрос 2: Когда была обработка данных?
 
-### Вопрос 2: Борьба с дублями в ClickHouse
+### Вопрос 3: Борьба с дублями в ClickHouse. Что хранили в ClickHouse?
 
 ```sql
 -- Используй ReplacingMergeTree
@@ -47,6 +48,10 @@ CREATE TABLE events_collapsing (
 ENGINE = CollapsingMergeTree(sign)
 ORDER BY id;
 ```
+### Вопрос 4: Как добиться отображения данных в near real time с помощью clickhouse? Как бороться с дублями в clickhouse?
+
+### Вопрос 5: Какие критерии выбора?
+
 
 ---
 
@@ -144,7 +149,7 @@ CREATE INDEX idx_composite ON orders (user_id, order_date DESC);
 
 ---
 
-### Задача 3: Способы избавления от дублей
+### Задача 3: Способы избавления от дублей на SQL
 
 ```sql
 -- Способ 1: ROW_NUMBER с DELETE
@@ -181,7 +186,7 @@ SELECT * FROM ranked WHERE rn = 1;
 
 ---
 
-### Задача 4: Борьба с перекосом данных
+### Задача 4: Борьба с перекосом данных в greenplum и spark
 
 **Перекос данных (Data Skew) - это когда одни узлы получают намного больше данных чем другие.**
 
@@ -230,7 +235,7 @@ df_salted = df.withColumn(
 
 ---
 
-### Задача 5: DELETE vs TRUNCATE
+### Задача 5: DELETE vs TRUNCATE. Как зачистить данные с диска при delete?
 
 ```sql
 -- DELETE
@@ -275,7 +280,7 @@ CLUSTER orders USING idx_orders;
 
 ---
 
-### Задача 6: Физические типы JOIN
+### Задача 6: Физические типы JOIN. В каком случае будем использовать каждый из них?
 
 ```sql
 -- 1. Hash Join (рекомендуется для больших таблиц)
