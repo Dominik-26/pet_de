@@ -1,6 +1,6 @@
 # 🎓 Информация о курсе
 
-[Программа курса](course/data-engineer-course.md)
+[**Программа курса**](course/data-engineer-course.md)
 
 # Контактная информация
 
