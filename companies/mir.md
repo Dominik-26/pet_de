@@ -1,3 +1,5 @@
+[← На главную](../README.md)
+
 # 🌍 МИР
 
 Вопросы с собеседований в МИР.
@@ -500,4 +502,4 @@ output_dict = {k,v: lambda input_dict.getByKey(), input_dict[input_dict.getByKey
 
 ```
 
-[← Вернуться в README](../README.md)
+[← На главную](../README.md)

@@ -1,3 +1,5 @@
+[← На главную](../README.md)
+
 # 📺 М.ВИДЕО
 
 Вопросы с собеседований в М.ВИДЕО (Data Engineer позиция).
@@ -293,4 +295,4 @@ SELECT * FROM kafka_events;
 ---
 
 
-[← Вернуться в README](../README.md)
+[← На главную](../README.md)
