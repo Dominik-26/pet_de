@@ -4,7 +4,7 @@
 
 Вопросы с собеседований в СБЕР.
 
-**Стек:** SQL, Python, Algorithms, ClickHouse
+**Стек:** SQL, Python, ClickHouse
 
 ---
 
