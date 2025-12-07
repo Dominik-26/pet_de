@@ -31,16 +31,16 @@
 | Компания | Стеки | Файл |
 |----------|------|------|
 | 🏦 **ОТП Банк** | SQL, Greenplum | [otp-bank.md](companies/otp-bank.md) |
-| 🏦 **СБЕР** | SQL, Python, Algorithms | [sber.md](companies/sber.md) |
+| 🏦 **СБЕР** | SQL, Python | [sber.md](companies/sber.md) |
 | 📺 **М.ВИДЕО** | ETL, Kafka, ClickHouse | [mvideomd](companies/mvideo.md) |
 | 🏢 **ДИТ** | Data Engineering | [dit.md](companies/dit.md) |
 | 📋 **Бюро** | Analytics, Airflow, SQL | [buro.md](companies/buro.md) |
-| 🌍 **МИР** | Backend, DevOps, Interviewing | [mir.md](companies/mir.md) |
+| 🌍 **МИР** | Spark, kafka | [mir.md](companies/mir.md) |
 | 📡 **Ростелеком** | SQL, ClickHouse, Airflow | [rostelecom.md](companies/rostelecom.md) |
 | 🚗 **Лада** | BI, SQL Optimization | [lada.md](companies/lada.md) |
 | 📱 **Мегафон** | SQL, Python, Complex Queries | [megafon.md](companies/megafon.md) |
 | 🏦 **СБЕР + IBS** | SQL, Joins, ETL | [sber-ibs.md](companies/sber-ibs.md) |
-| 🏦 **X5** | SQL, Joins, ETL | [sber-ibs.md](companies/x5.md) |
+| 🏦 **X5** | SQL, Joins, ETL | [x5.md](companies/x5.md) |
 
 
 ---
