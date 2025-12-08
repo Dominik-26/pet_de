@@ -39,7 +39,7 @@
 | 📡 **Ростелеком** | SQL, ClickHouse, Airflow | [rostelecom.md](companies/rostelecom.md) |
 | 🚗 **Лада** | BI, SQL Optimization | [lada.md](companies/lada.md) |
 | 📱 **Мегафон** | SQL, Python, Complex Queries | [megafon.md](companies/megafon.md) |
-| 🏦 **СБЕР + IBS** | SQL, Joins, ETL | [sber-ibs.md](companies/sber-ibs.md) |
+| 🏦 **СБЕР + IBS** | SQL, Joins, ETL | [sber-ibs.md](companies/sber.md) |
 | 🏦 **X5** | SQL, Joins, ETL | [x5.md](companies/x5.md) |
 
 
