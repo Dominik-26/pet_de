@@ -34,6 +34,7 @@
 **Ответ:**
 
 - **ReplacingMergeTree** — автоматически заменяет старые версии записей
+- **СollapsingMergeTree** — автоматически заменяет старые версии записей
 - **SummingMergeTree/AggregatingMergeTree** — для агрегаций
 - **DISTINCT** при SELECT для удаления дублей на лету
 - **Deduplicate block** — в настройках обработки INSERT
