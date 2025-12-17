@@ -26,7 +26,9 @@
 | 📱 Мегафон | SQL, Python, Complex Queries | [megafon.md](companies/megafon.md) |
 | 🏦 СБЕР + IBS | SQL, Joins, ETL | [sber-ibs.md](companies/sber.md) |
 | 🏦 X5 | SQL, Joins, ETL | [x5.md](companies/x5.md) |
-
+| 📦 OZON | MPP (Vertica, ClickHouse), Airflow, Hive, PySpark | [ozon.md](companies/ozon.md) |
+| 🌷 Flowwow | AWS S3, ClickHouse, Spark, Vault, SQL, Airflow, Python | [flowwow.md](companies/flowwow.md) |
+| 💻 ГК НефтеТрансСервис | Spark, PostgreSQL, Greenplum, ClickHouse, S3/HDFS | [neftetransservis.md](companies/neftetransservis.md) |
 
 ---
 
