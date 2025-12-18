@@ -36,6 +36,7 @@
 | 📄 РНПК | Apache Spark, PostgreSQL, Greenplum, ClickHouse, S3/HDFS | [rnpk.md](companies/rnpk.md) |
 | 🐝Вымпел Коммуникации - Билайн | ETL, Apache, Spark, NiFi, Airflow, SQL-запросы, Grafana/Prometheus | [beeline.md](companies/beeline.md) |
 | 📦 WB | Apache Spark, PostgreSQL, Greenplum, ClickHouse, S3/HDFS | [wb.md](companies/wb.md) |
+|  👗 Ламода | Python, SQL | [lamoda.md](companies/lamoda.md) |
 
 ---
 
