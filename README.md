@@ -25,10 +25,17 @@
 | 🚗 Лада | BI, SQL Optimization | [lada.md](companies/lada.md) |
 | 📱 Мегафон | SQL, Python, Complex Queries | [megafon.md](companies/megafon.md) |
 | 🏦 СБЕР + IBS | SQL, Joins, ETL | [sber-ibs.md](companies/sber.md) |
-| 🏦 X5 | SQL, Joins, ETL | [x5.md](companies/x5.md) |
+| 🛒X5 | SQL, Joins, ETL | [x5.md](companies/x5.md) |
 | 📦 OZON | MPP (Vertica, ClickHouse), Airflow, Hive, PySpark | [ozon.md](companies/ozon.md) |
 | 🌷 Flowwow | AWS S3, ClickHouse, Spark, Vault, SQL, Airflow, Python | [flowwow.md](companies/flowwow.md) |
 | 💻 ГК НефтеТрансСервис | Spark, PostgreSQL, Greenplum, ClickHouse, S3/HDFS | [neftetransservis.md](companies/neftetransservis.md) |
+| 🖥Альфа-инновация | Python, SQL, Spark, Airflow, Iceberg, Kafka, Hadoop\S3\S3-like | [alfa-innovatsiya.md](companies/alfa-innovatsiya.md) |
+| ⌨ I-Teco + Сбер | SQL, Spark, Joins | [iteco-sber.md](companies/iteco-sber.md) |
+| 🖼 Сбер | PostgreSQL, ClickHouse, Docker, Kubernetes, Python, Airflow | [kandinskii.md](companies/kandinskii.md) |
+| 📲 Диасофт | Apache Spark, PostgreSQL, Greenplum, ClickHouse, S3/HDFS | [diasoft.md](companies/diasoft.md) |
+| 📄 РНПК | Apache Spark, PostgreSQL, Greenplum, ClickHouse, S3/HDFS | [rnpk.md](companies/rnpk.md) |
+| 🐝Вымпел Коммуникации - Билайн | ETL, Apache, Spark, NiFi, Airflow, SQL-запросы, Grafana/Prometheus | [beeline.md](companies/beeline.md) |
+| 📦 WB | Apache Spark, PostgreSQL, Greenplum, ClickHouse, S3/HDFS | [wb.md](companies/wb.md) |
 
 ---
 
