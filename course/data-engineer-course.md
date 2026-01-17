@@ -294,7 +294,7 @@
 | **Adaptive Query Execution** | Что делает `spark.sql.adaptive.enabled: true` |
 | **Repartition vs Coalesce** | Когда использовать каждый |
 | **Skew данных** | Что это и как с этим бороться |
-
+| **UDF** | Что это и как используется |
 ### Практические вопросы
 
 1. **DataFrame API** — что это и чем отличается от RDD
