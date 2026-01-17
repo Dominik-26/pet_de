@@ -213,17 +213,6 @@
 
 **Источник:** [ROADMAPPERS - Airflow](https://halltape.github.io/HalltapeRoadmapDE/AIRFLOW/)
 
-#### Основные концепции
-
-| Концепция | Описание |
-|-----------|---------|
-| **Dataset** | Что это такое в контексте Airflow |
-| **Sensor** | Что представляет собой |
-| **Передача данных** | Как передавать данные между задачами |
-| **Operator vs Task** | Различия и взаимосвязь |
-| **Hook** | Что это и когда использовать |
-| **Типы операторов** | PythonOperator, BashOperator и т.д. |
-
 #### Контрольные вопросы
 
 1. **Dataset в Airflow** — что это такое
@@ -236,15 +225,6 @@
 
 **Источник:** [ROADMAPPERS - Kafka](https://halltape.github.io/HalltapeRoadmapDE/KAFKA/)
 
-#### Основные концепции
-
-| Концепция | Описание |
-|-----------|---------|
-| **Producer** | Что такое производитель сообщений |
-| **Consumer** | Что такое потребитель сообщений |
-| **Partition** | Как происходит разделение данных |
-| **Log Retention** | Как долго хранятся сообщения |
-| **Message Delivery** | Типы гарантий доставки |
 
 #### Контрольные вопросы
 
@@ -262,6 +242,13 @@
 1. **HDFS Overview:** [ROADMAPPERS - HADOOP](https://halltape.github.io/HalltapeRoadmapDE/HADOOP/)
 2. **Hadoop Ecosystem:** [ROADMAPPERS - HADOOP Ecosystem](https://halltape.github.io/HalltapeRoadmapDE/HADOOP/ECOSYSTEM_HADOOP/)
 
+#### Контрольные вопросы
+
+1. **Producer и Consumer** — что это такое и как они работают
+2. **Partition в Kafka** — как происходит разделение и распределение
+3. **Log Retention** — что это такое и какой по умолчанию
+4. **Типы доставки сообщений** — at-most-once, at-least-once, exactly-once
+
 Изучи архитектуру Hadoop, распределённую файловую систему и компоненты экосистемы.
 
 ---
@@ -270,9 +257,9 @@
 
 ### Архитектура и основы
 
-**Источник:** [ROADMAPPERS - Spark Architecture](https://halltape.github.io/HalltapeRoadmapDE/SPARK/ARCHITECTURE/)
+**Архитектура спарк:** [ROADMAPPERS - Spark Architecture](https://halltape.github.io/HalltapeRoadmapDE/SPARK/ARCHITECTURE/)
 
-**Полный курс:** [ROADMAPPERS - I'm a Data Engineer](https://halltape.github.io/HalltapeRoadmapDE/SPARK/ADVANCED/)
+**Про методы и функции спарка:** [ROADMAPPERS - Spark Advanced](https://halltape.github.io/HalltapeRoadmapDE/SPARK/ADVANCED/)
 
 Изучи все разделы, включая продвинутые темы.
 
@@ -295,23 +282,17 @@
 | **Repartition vs Coalesce** | Когда использовать каждый |
 | **Skew данных** | Что это и как с этим бороться |
 | **UDF** | Что это и как используется |
-### Практические вопросы
 
-1. **DataFrame API** — что это и чем отличается от RDD
-2. **Spark Streaming** — примеры использования
-3. **Driver и Executor** — какие их роли
-4. **SparkContext** — назначение и использование
-5. **Процесс вычисления** — как Spark выполняет операции
-6. **Ленивые операции** — что это и почему важно
-7. **Actions и Transformations** — приведи примеры каждого
-8. **Shuffle** — что это и когда происходит
-9. **Broadcast** — когда и почему использовать
-10. **Cache** — для чего используется в Spark
-11. **Cache vs Persist** — в чем разница
-12. **Производительность** — почему Spark быстрее MapReduce и чем удобнее
-13. **Adaptive Query Execution** — что делает эта опция
-14. **Repartition vs Coalesce** — когда использовать каждый
-15. **Skew данных** — что это и как влияет на производительность
+### Практические вопросы - знать что это за параметры
+  "spark.yarn.queue": "search",
+  "spark.driver.cores": 5,
+  "spark.driver.memory": "20g",
+  "spark.executor.cores": 5,
+  "spark.executor.memory": "20g",
+  "spark.executor.instances": 100,
+  "spark.default.parallelism": 10000,
+  "spark.sql.adaptive.enabled": true,
+  "spark.sql.shuffle.partitions": 10000,
 
 ### Пример задачи (определи трансформации и действия)
 
@@ -330,21 +311,6 @@
 
 **Источник:** [Google Документы: ClickHouse](https://docs.google.com/document/d/1Deqs-oPDtHMkXy9_yvxtCuNxb_IiD4Fa0yLxy-tfcUo/edit?tab=t.0)
 
-### Основные темы
-
-| Тема | Описание |
-|------|---------|
-| **Хранение данных** | Как ClickHouse хранит данные |
-| **Движки** | Какие движки доступны и их особенности |
-| **MergeTree** | Как работает основной семейство движков |
-| **Индексы** | Какие индексы используются и где они хранятся |
-| **Семейство MergeTree** | Какие варианты существуют (Replicated, Distributed и т.д.) |
-| **Primary Key vs Order By** | Различия при создании таблицы |
-| **Кардинальность** | Что это такое и как она влияет на распределение |
-| **Партиции** | Что это такое и как совмещаются с primary key |
-| **Распределённые таблицы** | Как сделать таблицу в кластере |
-| **Мутации** | Что это такое |
-| **UPDATE операция** | Как устроена в ClickHouse |
 
 ### Контрольные вопросы
 
