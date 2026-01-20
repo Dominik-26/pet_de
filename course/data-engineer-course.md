@@ -285,13 +285,21 @@
 
 ### Практические вопросы - знать что это за параметры
   "spark.yarn.queue": "search",
+  
   "spark.driver.cores": 5,
+  
   "spark.driver.memory": "20g",
+  
   "spark.executor.cores": 5,
+  
   "spark.executor.memory": "20g",
+  
   "spark.executor.instances": 100,
+  
   "spark.default.parallelism": 10000,
+  
   "spark.sql.adaptive.enabled": true,
+  
   "spark.sql.shuffle.partitions": 10000,
 
 ### Пример задачи (определи трансформации и действия)
