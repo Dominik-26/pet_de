@@ -6,14 +6,14 @@
 
 1. [Секция 1: Python](#секция-1-python)
 2. [Секция 2: SQL](#секция-2-sql)
-3. [Секция 3: Введение в реляционные базы данных](#секция-3-введение-в-реляционные-базы-данных)
-4. [Секция 4: Основы Data Warehouse](#секция-4-основы-data-warehouse)
-5. [Секция 5: Airflow & Kafka](#секция-7-airflow--kafka)
-6. [Секция 6: HDFS](#секция-5-hdfs)
-7. [Секция 7: Apache Spark](#секция-6-apache-spark)
-8. [Секция 8: ClickHouse](#секция-8-clickhouse)
-9. [Секция 9: S3 и объектное хранилище](#секция-9-s3-и-объектное-хранилище)
-10. [Топ главы : Trino, Iceberg и др](#секция-10-s3-и-объектное-хранилище)
+3. [Секция 3: Введение в реляционные базы данных](#section-3)
+4. [Секция 4: Основы Data Warehouse](#section-4)
+5. [Секция 5: Airflow & Kafka](#section-5)
+6. [Секция 6: HDFS](#section-6)
+7. [Секция 7: Apache Spark](#section-7)
+8. [Секция 8: ClickHouse](#section-8)
+9. [Секция 9: S3 и объектное хранилище](#section-9)
+10. [Топ главы : Trino, Iceberg и др](#section-10)
 
 ---
 
@@ -151,6 +151,7 @@
 
 ---
 
+<a name="section-3"></a>
 ## Секция 3: Введение в реляционные базы данных
 
 ### Теоретические материалы
@@ -188,6 +189,7 @@
 
 ---
 
+<a name="section-4"></a>
 ## Секция 4: Основы Data Warehouse
 
 ### Теоретические материалы
@@ -208,6 +210,7 @@
 
 ---
 
+<a name="section-5"></a>
 ## Секция 5: Airflow & Kafka
 
 ### Apache Airflow
@@ -235,7 +238,7 @@
 4. **Типы доставки сообщений** — at-most-once, at-least-once, exactly-once
 
 ---
-
+<a name="section-6"></a>
 ## Секция 6: HDFS
 
 ### Материалы для изучения
@@ -253,7 +256,7 @@
 Изучи архитектуру Hadoop, распределённую файловую систему и компоненты экосистемы.
 
 ---
-
+<a name="section-7"></a>
 ## Секция 7: Apache Spark
 
 ### Архитектура и основы
@@ -314,6 +317,7 @@
 
 ---
 
+<a name="section-8"></a>
 ## Секция 8: ClickHouse
 
 ### Справочник по ClickHouse
@@ -335,9 +339,11 @@
 10. **Мутации** — что это такое и когда использовать
 11. **UPDATE в ClickHouse** — как работает эта операция
 12. **Materialized view** — что это в кликхауз
+13. Разница WHERE и PREWHERE
 
 ---
 
+<a name="section-9"></a>
 ## Секция 9: S3 и объектное хранилище
 
 ### Справочник по S3
@@ -348,54 +354,41 @@
 
 ---
 
+<a name="section-10"></a>
 ## Секция 10: Топ главы — Trino, Iceberg и др.
 
 ---
 
 ### 🔹 Trino
 
-- 📖 **Почему Trino такой быстрый: архитектура оптимизатора SQL-запросов**  
-  Источник: Хабр  
-
-- 📖 **Мой опыт эксплуатации кластера Trino**  
-  Источник: Хабр  
-
-- 📖 **Что такое Trino: MPP-аналитика без копирования данных**  
-  Источник: Хабр  
-
+- [Статья про Трино ](https://habr.com/ru/companies/cedrusdata/articles/744934/?ysclid=mjcwpglpgu510925958)
+- [Что такое Трино ](https://bigdataschool.ru/blog/news/what-is-trino/)
+- [Эксплуатация Trino](https://habr.com/ru/articles/863854/?ysclid=mjcws0r924930781341)
+ 
 ---
 
 ### 🔹 Iceberg
 
-- 📖 **Index — Я – Дата Инженер**  
-  Источник: Я – Дата Инженер  
-
-- 📖 **Статьи про Iceberg**  
-  Источник: Я – Дата Инженер  
-
----
+- [Статья про Lakehouse](https://halltape.github.io/HalltapeRoadmapDE/DWH/DataLakeHouse/)
+- [Cтатья про формат Iceberg ](https://halltape.github.io/HalltapeRoadmapDE/DWH/DataLakeHouse/ICEBERG/)
+- Книга про Iceberg  лежит [тут](https://drive.google.com/drive/folders/1V37-u4tQgWICDWUTevm5iV_27aJTnj69) 
 
 ### 🔹 Kubernetes
 
-- 📖 **Kuber — Kubernetes**  
-  Источник: Google Документы  
+- [Kubernetes](https://docs.google.com/document/d/1S2PhHk67HJB2mH6KA6kHlQdxKcTaEXQu8zphSyYbhg0/edit?tab=t.0#heading=h.mw9dxcr9ln2y)
 
 ---
 
 ### 🔹 dbt
 
-- 📖 **Index — Я – Дата Инженер**  
-  Источник: Я – Дата Инженер  
+- [Что такое DBT](https://halltape.github.io/HalltapeRoadmapDE/DBT/)
 
-- 📖 **Materializations в dbt**  
-  https://docs.getdbt.tech/docs/build/materializations/
-
+- [Материализации в DBT](https://docs.getdbt.tech/docs/build/materializations/?ysclid=mlexw562dm970913900)
 ---
 
 ### 🔹 OpenMetadata
 
-- 📖 **Каталог данных — почему без него непросто и как всё организовать с максимальной пользой**  
-  Источник: Хабр  
+- [Openmetadata ]([https://halltape.github.io/HalltapeRoadmapDE/DBT/](https://habr.com/ru/companies/mkb/articles/766716/?ysclid=mlkrh2j141793936410))
 
 ---
 
