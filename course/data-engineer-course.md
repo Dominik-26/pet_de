@@ -6,22 +6,21 @@
 
 1. [Секция 1: Python](#секция-1-python)
 2. [Секция 2: SQL](#секция-2-sql)
-3. [Секция 3: Введение в реляционные базы данных](#section-3)
-4. [Секция 4: Основы Data Warehouse](#section-4)
-5. [Секция 5: Airflow & Kafka](#section-5)
-6. [Секция 6: HDFS](#section-6)
-7. [Секция 7: Apache Spark](#section-7)
-8. [Секция 8: ClickHouse](#section-8)
-9. [Секция 9: S3 и объектное хранилище](#section-9)
-10. [Топ главы : Trino, Iceberg и др](#section-10)
+3. [Секция 3: Введение в реляционные базы данных](#секция-3-введение-в-реляционные-базы-данных)
+4. [Секция 4: Основы Data Warehouse](#секция-4-основы-data-warehouse)
+5. [Секция 5: Airflow & Kafka](#секция-7-airflow--kafka)
+6. [Секция 6: HDFS](#секция-5-hdfs)
+7. [Секция 7: Apache Spark](#секция-6-apache-spark)
+8. [Секция 8: ClickHouse](#секция-8-clickhouse)
+9. [Секция 9: S3 и объектное хранилище](#секция-9-s3-и-объектное-хранилище)
 
 ---
 
-## Секция 1: Python
+## Секция 1: Python 
 
-### Программа обучения
+> Длительность: 4 недели
 
-#### Модуль 1: Базовые алгоритмы и структуры данных
+### Модуль 1: Базовые алгоритмы и структуры данных
 
 **Источник:** [Алгоритмы и структуры данных (МФТИ)](https://cs.mipt.ru/algo/category/sem_1.html)
 
@@ -29,7 +28,7 @@
 
 | № | Раздел | Описание |
 |---|--------|---------|
-| 6 | Списки | Контест на списками |
+| 6 | Списки | Контест по спискам |
 | 7 | Контрольная работа №1 | Контрольная работа по пройденным темам |
 | 8 | Сортировки | Алгоритмы сортировок |
 | 9 | Рекурсия | Рекурсивные алгоритмы |
@@ -37,39 +36,39 @@
 
 **Подхода к обучению:**
 - Почитай материалы и разобраться с теорией
-- При возникновении вопросов используй GPT с промптами
-- Просите примеры задач и практические примеры
+- При возникновении вопросов используй GPT - просите примеры задач с кодом решения
 
-#### Модуль 2: Видеоресурсы по сортировкам и алгоритмам
+### Модуль 2: Сортировки и алгоритмы
 
-**Видео: Сортировки** [https://www.youtube.com/watch?v=6sMGvQEFFt8](https://www.youtube.com/watch?v=6sMGvQEFFt8)
+**Источник:** [Сортировки (видео)](https://www.youtube.com/watch?v=6sMGvQEFFt8)
 - Понимание принципов алгоритмов сортировки
 - Визуализация работы различных алгоритмов
 
-**Видео: Динамическое программирование** [https://youtu.be/UVAfng6OCW0?si=z6BMo2UlQbDFL2sx](https://youtu.be/UVAfng6OCW0?si=z6BMo2UlQbDFL2sx)
+**Источник:** [Динамическое программирование (видео)](https://youtu.be/UVAfng6OCW0?si=z6BMo2UlQbDFL2sx)
 - Основные концепции динамического программирования
 - Примеры задач и их решение
 
-#### Модуль 3: Продвинутое программирование на Python
+### Модуль 3: Продвинутое программирование на Python
 
 **Источник:** [Продвинутое программирование на Python (МФТИ)](https://cs.mipt.ru/advanced_python)
 
 Изучить модули с **5-го по 9-й**:
 - Темы, выходящие за рамки базового синтаксиса
-- При возникновении вопросов используй GPT с запросом на примеры
-- Просите готовые примеры кода и объяснения
+- При возникновении вопросов используй GPT - просите примеры задач с кодом решения
 
-#### Модуль 4: Общий справочник по Python
-
-**Источник:** [Habr: Полное руководство по Python](https://habr.com/ru/articles/728568/)
-- Полный справочник по синтаксису и возможностям Python
-- Используй как справочник при необходимости
-
-#### Модуль 5: Контекстные менеджеры
+### Модуль 4: Контекстные менеджеры
 
 **Источник:** [Habr: Контекстные менеджеры в Python](https://habr.com/ru/articles/739326/)
 - Глубокое погружение в механизм контекстных менеджеров
 - Практические примеры использования
+
+### Теоретические материалы
+
+#### Общий справочник по Python
+
+**Источник:** [Habr: Полное руководство по Python](https://habr.com/ru/articles/728568/)
+- Полный справочник по синтаксису и возможностям Python
+- Используй как справочник при необходимости
 
 ### Практические задачи
 
@@ -81,7 +80,7 @@
 
 Начни с задач уровня **Easy**, затем переходи к более сложным в зависимости от прогресса.
 
-### Контрольные вопросы по Python
+### Контрольные вопросы
 
 Убедись, что ты понимаешь следующие концепции:
 
@@ -98,35 +97,38 @@
 11. **Методы для контекстного менеджера** — какие методы необходимо реализовать (`__enter__`, `__exit__`)
 12. **Class Methods и Static Methods** — отличия и применение
 13. **Итераторы и генераторы** — принцип работы, отличия, примеры использования
-14. **Декоратор** — Что такое декоратор
 
 ---
 
 ## Секция 2: SQL
 
-### Полный справочник по SQL
+> Длительность: 3 недели
 
-**Источник:** [SQL Полная памятка — Google Документы](https://docs.google.com/document/d/1TDzfSVYTNEQbLJv-yrNPZSQqR-oCqBcdO7nSgPNHMPI/edit?tab=t.0)
+### Модуль 1: Джоины
 
-### Основные темы: Джоины
-
-#### Материалы для изучения
+Основные курсы:
 
 1. **Связи между таблицами:** [Stepik - Шаг 1](https://stepik.org/lesson/308885/step/1?unit=291011)
 2. **Запросы на выборку и соединение таблиц:** [Stepik - Шаг 1](https://stepik.org/lesson/308886/step/1?unit=291012)
 3. **Задачи практики:** [Stepik - Шаг 8: База данных "Учебная аналитика по курсу"](https://stepik.org/lesson/404275/step/8?unit=393473)
    - Выполни все задания в этом шаге
+  
+### Практические задачи
 
-### Практические задачи на LeetCode
+#### LeetCode Database
 
 **Источник:** [LeetCode - Database Problems](https://leetcode.com/problemset/database/)
 
 **Уровень сложности:** Medium
 
-#### Задачи на оконные функции (Easy)
+#### Задачи на оконные функции 
+
+**Источники:**
 
 - [Rank Scores](https://leetcode.com/problems/rank-scores/description/)
 - [Second Highest Salary](https://leetcode.com/problems/second-highest-salary/description/)
+
+**Уровень сложности:** Easy
 
 #### Задачи на подзапросы и CTE
 
@@ -149,22 +151,30 @@
 
 **Источник:** [StrataScratch - SQL Problems](https://www.stratascratch.com/)
 
+### Теоретические материалы
+
+#### Полный справочник по SQL
+
+**Источник:** [SQL Полная памятка — Google Документы](https://docs.google.com/document/d/1TDzfSVYTNEQbLJv-yrNPZSQqR-oCqBcdO7nSgPNHMPI/edit?tab=t.0)
+
 ---
 
-<a name="section-3"></a>
 ## Секция 3: Введение в реляционные базы данных
+
+> Длительность: 1 неделя
 
 ### Теоретические материалы
 
-1. **ОЛTP vs OLAP системы:** [Zen: Введение в реляционные БД](https://dzen.ru/a/ZumWFZ9ztwDXdcQc)
+1. **ОЛTP vs OLAP системы:** [Введение в реляционные БД - dzen](https://dzen.ru/a/ZumWFZ9ztwDXdcQc)
 2. **Виды баз данных:** [Habr: Большой обзор типов СУБД](https://habr.com/ru/companies/amvera/articles/754702/)
 3. **Основы реляционных БД:** [Google Диск: Основные материалы](https://drive.google.com/drive/folders/11OLy9jEoAD7KJs2RvnFyokTZLyWZeyqR)
+4. **Тематические лекции:** [Видео - Telegram](https://t.me/c/2710912361/5/40)
 
-### Индексы
+### Модуль 1: Индексы
 
 **Источник:** [ROADMAPPERS - Индексы и партиции](https://halltape.github.io/HalltapeRoadmapDE/Indexes_and_partitions/)
 
-### GreenPlum
+### Модуль 2: GreenPlum
 
 **Источник:** [ROADMAPPERS - GreenPlum](https://halltape.github.io/HalltapeRoadmapDE/GREENPLUM/)
 
@@ -189,14 +199,25 @@
 
 ---
 
-<a name="section-4"></a>
 ## Секция 4: Основы Data Warehouse
+
+> Длительность: 1 нелделя
 
 ### Теоретические материалы
 
 **Источник:** [Google Диск: Папка с материалами](https://drive.google.com/drive/folders/1RqQl1EAKkDZni0urrzOxRnyWKzxC3-wx)
 
-При возникновении вопросов просили видеоматериалы.
+При возникновении вопросов можешь посмотреть [видео материал](https://t.me/c/2710912361/5/49).
+
+### Модуль 1: HDFS
+
+**Источник:** [HDFS](https://github.com/Artemlin6231/HalltapeRoadmapDE/tree/main/docs/HADOOP)
+
+---
+
+### Модуль 2: Hadoop
+
+**Источник:** [Hadoop](https://github.com/Artemlin6231/HalltapeRoadmapDE/tree/main/docs/HADOOP/ECOSYSTEM_HADOOP)
 
 ### Контрольные вопросы
 
@@ -210,12 +231,24 @@
 
 ---
 
-<a name="section-5"></a>
 ## Секция 5: Airflow & Kafka
 
-### Apache Airflow
+> Длительность: 5-6 дней
 
-**Источник:** [ROADMAPPERS - Airflow](https://halltape.github.io/HalltapeRoadmapDE/AIRFLOW/)
+### Модуль 1: Apache Airflow
+
+**Источник:** [ROADMAPPERS - Airflow](https://roadmapde.roadmappers.ru/content/AIRFLOW/airflow)
+
+#### Основные концепции
+
+| Концепция | Описание |
+|-----------|---------|
+| **Dataset** | Что это такое в контексте Airflow |
+| **Sensor** | Что представляет собой |
+| **Передача данных** | Как передавать данные между задачами |
+| **Operator vs Task** | Различия и взаимосвязь |
+| **Hook** | Что это и когда использовать |
+| **Типы операторов** | PythonOperator, BashOperator и т.д. |
 
 #### Контрольные вопросы
 
@@ -225,10 +258,19 @@
 4. **Operator vs Task vs Hook vs Sensor** — в чем отличия
 5. **Типы операторов** — какие ты использовал и примеры
 
-### Apache Kafka
+### Модуль 2: Apache Kafka
 
-**Источник:** [ROADMAPPERS - Kafka](https://halltape.github.io/HalltapeRoadmapDE/KAFKA/)
+**Источник:** [ROADMAPPERS - Kafka](https://github.com/Artemlin6231/HalltapeRoadmapDE/tree/main/docs/KAFKA)
 
+#### Основные концепции
+
+| Концепция | Описание |
+|-----------|---------|
+| **Producer** | Что такое производитель сообщений |
+| **Consumer** | Что такое потребитель сообщений |
+| **Partition** | Как происходит разделение данных |
+| **Log Retention** | Как долго хранятся сообщения |
+| **Message Delivery** | Типы гарантий доставки |
 
 #### Контрольные вопросы
 
@@ -238,34 +280,27 @@
 4. **Типы доставки сообщений** — at-most-once, at-least-once, exactly-once
 
 ---
-<a name="section-6"></a>
-## Секция 6: HDFS
 
-### Материалы для изучения
+## Пет проект: Построение DWH
 
-1. **HDFS Overview:** [ROADMAPPERS - HADOOP](https://halltape.github.io/HalltapeRoadmapDE/HADOOP/)
-2. **Hadoop Ecosystem:** [ROADMAPPERS - HADOOP Ecosystem](https://halltape.github.io/HalltapeRoadmapDE/HADOOP/ECOSYSTEM_HADOOP/)
+**Материалы для ознакомления перед началом выполнения:** [основы Docker](https://t.me/c/2710912361/6/23)
 
-#### Контрольные вопросы
+В рамках проекта требуется:
 
-1. **Producer и Consumer** — что это такое и как они работают
-2. **Partition в Kafka** — как происходит разделение и распределение
-3. **Log Retention** — что это такое и какой по умолчанию
-4. **Типы доставки сообщений** — at-most-once, at-least-once, exactly-once
-
-Изучи архитектуру Hadoop, распределённую файловую систему и компоненты экосистемы.
+1. Развернуть все инструменты в Docker согласно [инструкции](https://github.com/ArtemPodvalnyi/DE_Mentoring_Course/blob/main/Training/Training_instruction.md)
+2. Выполнить задание №2 из [материала](https://t.me/c/2710912361/6/29)
 
 ---
-<a name="section-7"></a>
-## Секция 7: Apache Spark
+
+## Секция 6: Apache Spark
+
+> Длительность: 1.5 недели
 
 ### Архитектура и основы
 
-**Архитектура спарк:** [ROADMAPPERS - Spark Architecture](https://halltape.github.io/HalltapeRoadmapDE/SPARK/ARCHITECTURE/)
-
-**Про методы и функции спарка:** [ROADMAPPERS - Spark Advanced](https://halltape.github.io/HalltapeRoadmapDE/SPARK/ADVANCED/)
-
-Изучи все разделы, включая продвинутые темы.
+- [Архитектура Spark](https://github.com/Artemlin6231/HalltapeRoadmapDE/tree/main/docs/SPARK/ARCHITECTURE) 
+- [Продвинутый Spark](https://github.com/Artemlin6231/HalltapeRoadmapDE/tree/main/docs/SPARK/ADVANCED)
+- [Видео](https://t.me/c/2710912361/5/58)
 
 ### Основные концепции
 
@@ -285,45 +320,66 @@
 | **Adaptive Query Execution** | Что делает `spark.sql.adaptive.enabled: true` |
 | **Repartition vs Coalesce** | Когда использовать каждый |
 | **Skew данных** | Что это и как с этим бороться |
-| **UDF** | Что это и как используется |
 
-### Практические вопросы - знать что это за параметры
-  "spark.yarn.queue": "search",
-  
-  "spark.driver.cores": 5,
-  
-  "spark.driver.memory": "20g",
-  
-  "spark.executor.cores": 5,
-  
-  "spark.executor.memory": "20g",
-  
-  "spark.executor.instances": 100,
-  
-  "spark.default.parallelism": 10000,
-  
-  "spark.sql.adaptive.enabled": true,
-  
-  "spark.sql.shuffle.partitions": 10000,
+### Практические вопросы
 
-### Пример задачи (определи трансформации и действия)
-
+1. **DataFrame API** — что это и чем отличается от RDD
+2. **Spark Streaming** — примеры использования
+3. **Driver и Executor** — какие их роли
+4. **SparkContext** — назначение и использование
+5. **Процесс вычисления** — как Spark выполняет операции
+6. **Ленивые операции** — что это и почему важно
+7. **Actions и Transformations** — приведи примеры каждого
+8. **Shuffle** — что это и когда происходит
+9. **Broadcast** — когда и почему использовать
+10. **Cache** — для чего используется в Spark
+11. **Cache vs Persist** — в чем разница
+12. **Производительность** — почему Spark быстрее MapReduce и чем удобнее
+13. **Adaptive Query Execution** — что делает эта опция
+14. **Repartition vs Coalesce** — когда использовать каждый
+15. **Skew данных** — что это и как влияет на производительность
+16.  Что будет работать быстрее и почему?
+    - `df.filter(F.col("date")=="2024").sum("actions").aggby(day)`
+    - `df.sum("actions").aggby(day).filter(F.col("date")=="2024").sum("actions").aggby(day)`
+17. Что из приведённого выше является трансформациями, а что — действиями?
+18. Каково назначнеие следующих параметров?
 ```
-1) df.filter(F.col("date")=="2024").sum("actions").aggby(day)
-2) df.sum("actions").aggby(day).filter(F.col("date")=="2024").sum("actions").aggby(day)
+"spark.yarn.queue": "search"
+"spark.driver.cores": 5
+"spark.driver.memory": "20g"
+"spark.executor.cores": 5
+"spark.executor.memory": "20g"
+"spark.executor.instances": 100
+"spark.default.parallelism": 10000
+"spark.sql.adaptive.enabled": true
+"spark.sql.shuffle.partitions": 10000
 ```
-
-Какие операции здесь трансформации, а какие действия? Какое выражение работает быстрее и почему?
-
+   
 ---
 
-<a name="section-8"></a>
-## Секция 8: ClickHouse
+## Секция 7: ClickHouse и объединенное хранилище
 
-### Справочник по ClickHouse
+> Длительноть: 1.5 недели
+
+### Модуль 1: ClickHouse
 
 **Источник:** [Google Документы: ClickHouse](https://docs.google.com/document/d/1Deqs-oPDtHMkXy9_yvxtCuNxb_IiD4Fa0yLxy-tfcUo/edit?tab=t.0)
 
+### Основные темы
+
+| Тема | Описание |
+|------|---------|
+| **Хранение данных** | Как ClickHouse хранит данные |
+| **Движки** | Какие движки доступны и их особенности |
+| **MergeTree** | Как работает основной семейство движков |
+| **Индексы** | Какие индексы используются и где они хранятся |
+| **Семейство MergeTree** | Какие варианты существуют (Replicated, Distributed и т.д.) |
+| **Primary Key vs Order By** | Различия при создании таблицы |
+| **Кардинальность** | Что это такое и как она влияет на распределение |
+| **Партиции** | Что это такое и как совмещаются с primary key |
+| **Распределённые таблицы** | Как сделать таблицу в кластере |
+| **Мутации** | Что это такое |
+| **UPDATE операция** | Как устроена в ClickHouse |
 
 ### Контрольные вопросы
 
@@ -338,15 +394,8 @@
 9. **Распределённые таблицы** — как сделать таблицу в кластере
 10. **Мутации** — что это такое и когда использовать
 11. **UPDATE в ClickHouse** — как работает эта операция
-12. **Materialized view** — что это в кликхауз
-13. Разница WHERE и PREWHERE
 
----
-
-<a name="section-9"></a>
-## Секция 9: S3 и объектное хранилище
-
-### Справочник по S3
+### Модуль 2: S3
 
 **Источник:** [Google Документы: S3 и объектное хранилище](https://docs.google.com/document/d/1aXVGCDV4lLnxP3jii1ryt8wtHo_3y1sSwmvQvnzm1dw/edit?tab=t.0)
 
@@ -354,77 +403,49 @@
 
 ---
 
-<a name="section-10"></a>
-## Секция 10: Топ главы — Trino, Iceberg и др.
+## Пет проект: Построение стриминга
+
+Для выполнения проекта выполни задание №1 из [материала](https://t.me/c/2710912361/6/29)
 
 ---
 
-### 🔹 Trino
-
-- [Статья про Трино ](https://habr.com/ru/companies/cedrusdata/articles/744934/?ysclid=mjcwpglpgu510925958)
-- [Что такое Трино ](https://bigdataschool.ru/blog/news/what-is-trino/)
-- [Эксплуатация Trino](https://habr.com/ru/articles/863854/?ysclid=mjcws0r924930781341)
- 
----
-
-### 🔹 Iceberg
-
-- [Статья про Lakehouse](https://halltape.github.io/HalltapeRoadmapDE/DWH/DataLakeHouse/)
-- [Cтатья про формат Iceberg ](https://halltape.github.io/HalltapeRoadmapDE/DWH/DataLakeHouse/ICEBERG/)
-- Книга про Iceberg  лежит [тут](https://drive.google.com/drive/folders/1V37-u4tQgWICDWUTevm5iV_27aJTnj69) 
-
-### 🔹 Kubernetes
-
-- [Kubernetes](https://docs.google.com/document/d/1S2PhHk67HJB2mH6KA6kHlQdxKcTaEXQu8zphSyYbhg0/edit?tab=t.0#heading=h.mw9dxcr9ln2y)
-
----
-
-### 🔹 dbt
-
-- [Что такое DBT](https://halltape.github.io/HalltapeRoadmapDE/DBT/)
-
-- [Материализации в DBT](https://docs.getdbt.tech/docs/build/materializations/?ysclid=mlexw562dm970913900)
----
-
-### 🔹 OpenMetadata
-
-- [Openmetadata ]([https://halltape.github.io/HalltapeRoadmapDE/DBT/](https://habr.com/ru/companies/mkb/articles/766716/?ysclid=mlkrh2j141793936410))
-
----
-
-
-## Финальный проект
+## Финальная подготовка
 
 ### Придумываем историю
 
-По завершении всех секций, разработай собственный проект Data Engineering, который интегрирует знания из всех изученных разделов.
+После прохождения основного теоретического курса:
+
+1. Составь параграф для составления собственной легенды, который я заполню
+2. Собери и изучи вопросы, которые спрашивают по опыту
 
 ---
 
-## Рекомендуемый порядок прохождения
+## Выход на рынок
 
-### Фаза 1: Фундамент
-- ✅ Секция 1: Python (базовые алгоритмы и структуры)
-- ✅ Секция 2: SQL (основы и практика)
+### Краткая инструкция для оформления страницы [hh.ru](https://lyubertsy.hh.ru/)
 
-### Фаза 2: Базы данных и теория
-- ✅ Секция 3: Реляционные БД
-- ✅ Секция 4: Data Warehouse основы
+1. Ставим **геолокацию Москва**
+2. Рекомендую один раз написать сопроводительное письмо и копипастить при отклике
+3. Рекомендуется подтвердить какой-нибудь **навык** (python, sql)
+4. Надо добавить **все возможные навыки** в резюме
+5. Должно быть в достижениях **улучшил на X%**, сократил, оптимизировал и тд.
+6. Надо стабильно сидеть и , так всегда будешь в топе!
 
-### Фаза 3: Распределённые системы
-- ✅ Секция 5: HDFS
-- ✅ Секция 6: Apache Spark
+### Краткая инструкция: Как правильно откликаться на вакансии
+**вести активность на hh**
+1. Откликаемся **вообще на все**, но лучше по 10 откликов в день, чтобы в моменте не было слишком много
+2. Если кажется, что стек не подходит - неважно. Первоочередная задача это первые две недели **потренироваться**, **пощупать рынок**, **понять свои слабые места**
+3. Когда пишет hr, не говорим сразу свои зарплатные ожидания, спрашиваем у них **"А какая у вас вилка"** или что-то в этом роде, даже если немного не подходит - **не отказываемся**. Если hr говорит, что у них гибрид , офис и вам это не подходит - **не отказываемся**, нам **важно набить руку**
+4. Лучше чтобы сначала были собесы **НЕ В ТОП** компании (не WB, X5, Lamoda, Ozon и тд.). Если все же оттуда написала hr - **не отказываемся**, иначе можно упустить вакансии. В большинстве компаний нету фриза после этого
 
-### Фаза 4: Оркестрация и потоковые данные
-- ✅ Секция 7: Airflow & Kafka
+### Таблица HR
 
-### Фаза 5: Хранилища данных
-- ✅ Секция 8: ClickHouse
-- ✅ Секция 9: S3 и объектные хранилища
+Для удобства есть [таблица с контактами HR](https://docs.google.com/spreadsheets/d/1_ojkZWSZYTCfs9YuZUHFsWEj7aM_MdaD1prp-TGY01s/edit?gid=0#gid=0). Можно на [hh.ru](https://lyubertsy.hh.ru/) находить вакансию компании и сразу писать их HR. 
 
-### Фаза 6: Применение знаний
-- ✅ Финальный проект
+\* Если у вас также есть контакт - записывайте в таблицу!
 
----
+### Как вести себя на собеседованиях?
+
+Строго рекомендуется к ознакомлению [памятка](https://github.com/ArtemPodvalnyi/DE_Mentoring_Course/blob/main/course/interview_guide.md) - там найдешь инормацию и о том, как правильно себя вести, и о том, как стоит отвечать на вопросы
 
 [← На главную](../README.md)
