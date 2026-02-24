@@ -174,11 +174,11 @@
 
 ### Модуль 1: Индексы
 
-**Источник:** [ROADMAPPERS - Индексы и партиции](https://halltape.github.io/HalltapeRoadmapDE/Indexes_and_partitions/)
+**Источник:** [ROADMAPPERS - Индексы и партиции](https://github.com/Artemlin6231/HalltapeRoadmapDE/tree/main/docs/Indexes_and_partitions)
 
 ### Модуль 2: GreenPlum
 
-**Источник:** [ROADMAPPERS - GreenPlum](https://halltape.github.io/HalltapeRoadmapDE/GREENPLUM/)
+**Источник:** [ROADMAPPERS - GreenPlum](https://github.com/Artemlin6231/HalltapeRoadmapDE/tree/main/docs/GREENPLUM)
 
 Хорошо написано описание распределённой обработки данных и параллельных вычислений.
 
