@@ -450,4 +450,32 @@
 
 Строго рекомендуется к ознакомлению [памятка](https://github.com/ArtemPodvalnyi/DE_Mentoring_Course/blob/main/course/interview_guide.md) - там найдешь инормацию и о том, как правильно себя вести, и о том, как стоит отвечать на вопросы
 
+## Современный стек
+
+Вот подборка различных материалов по некоторым современным инструментам и подходам. Также стоит ознакомиться
+
+### Trino
+
+- [Про архитектуруоптимизатора SQL-запросов](https://habr.com/ru/companies/cedrusdata/articles/744934/?ysclid=mjcwpglpgu510925958)
+- [Опыт эксплуатации Trino](https://habr.com/ru/articles/863854/?ysclid=mjcws0r924930781341)
+- [Еще одна статья про архитектуру и принципы работы Trino](https://bigdataschool.ru/blog/news/what-is-trino/)
+
+
+### Iceberg
+
+- [Статья про iceberg](https://halltape.github.io/HalltapeRoadmapDE/DWH/DataLakeHouse/)
+
+### Kubernetes
+
+- [Материал "Оркестрация и Kubernetes"](https://docs.google.com/document/d/1S2PhHk67HJB2mH6KA6kHlQdxKcTaEXQu8zphSyYbhg0/edit?tab=t.0)
+
+### DBT
+
+- [Статья про DBT](https://halltape.github.io/HalltapeRoadmapDE/DBT/)
+- [Материализации](https://docs.getdbt.tech/docs/build/materializations/?ysclid=mlexw562dm970913900)
+
+### Openmetadata
+
+- [Про организацию каталога данных](https://habr.com/ru/companies/mkb/articles/766716/?ysclid=mlkrh2j141793936410)
+
 [← На главную](../README.md)
