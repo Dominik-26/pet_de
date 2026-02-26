@@ -15,6 +15,7 @@
 9. [Пет проект: Построение стриимнга](#пет-проект-построение-стриминга)
 10. [Финальная проработка истории](#финальная-подготовка)
 11. [Информация для поиска работы](#выход-на-рынок)
+12. [Современный стек](#современный-стек)
 
 ---
 
@@ -462,8 +463,8 @@
 
 
 ### Iceberg
-
-- [Статья про iceberg](https://halltape.github.io/HalltapeRoadmapDE/DWH/DataLakeHouse/)
+- [Статья про Lakehouse](https://github.com/Artemlin6231/HalltapeRoadmapDE/tree/main/docs/DWH/DataLakeHouse)
+- [Статья про iceberg](https://github.com/Artemlin6231/HalltapeRoadmapDE/tree/main/docs/DWH/DataLakeHouse/ICEBERG)
 
 ### Kubernetes
 
@@ -471,7 +472,7 @@
 
 ### DBT
 
-- [Статья про DBT](https://halltape.github.io/HalltapeRoadmapDE/DBT/)
+- [Статья про DBT](https://github.com/Artemlin6231/HalltapeRoadmapDE/tree/main/docs/DBT)
 - [Материализации](https://docs.getdbt.tech/docs/build/materializations/?ysclid=mlexw562dm970913900)
 
 ### Openmetadata
