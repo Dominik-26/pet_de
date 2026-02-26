@@ -37,6 +37,10 @@
 | 🐝Вымпел Коммуникации - Билайн | ETL, Apache, Spark, NiFi, Airflow, SQL-запросы, Grafana/Prometheus | [beeline.md](companies/beeline.md) |
 | 📦 WB | Apache Spark, PostgreSQL, Greenplum, ClickHouse, S3/HDFS | [wb.md](companies/wb.md) |
 |  👗 Ламода | Python, SQL | [lamoda.md](companies/lamoda.md) |
+|  👔 Иннотех облако | Python, Airflow, ETL/ELT, Spark, ClickHouse, PostgreSQL | [innotech-cloud.md](companies/innotech-cloud.md) |
+|  💳 Т-Банк | ETL/ELT, Data Lake, Data Vault, Greenplum, Spark, Flink, Kafka | [t-bank.md](companies/t-bank.md) |
+|  ✈ S7 | Management, SQL, PostgreSQL, ClickHouse, Airflow, Kafka, Spark, Python | [s7.md](companies/s7.md) |
+|  🏢 IT One | SQL, T-SQL, MS SQL Server, Window Functions | [it-one.md](companies/it-one.md) |
 
 ---
 
