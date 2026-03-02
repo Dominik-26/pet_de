@@ -466,6 +466,7 @@
 ### Iceberg
 - [Статья про Lakehouse](https://github.com/Artemlin6231/HalltapeRoadmapDE/tree/main/docs/DWH/DataLakeHouse)
 - [Статья про iceberg](https://github.com/Artemlin6231/HalltapeRoadmapDE/tree/main/docs/DWH/DataLakeHouse/ICEBERG)
+- [Подробно про iceberg](https://ivan-shamaev.ru/apache-iceberg-tutorial-architecture-how-to-work/)
 
 ### Kubernetes
 
