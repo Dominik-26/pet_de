@@ -488,6 +488,9 @@
 
 
 ### Практические лекции по инструментам
+Пароль: dataengineerlab
+https://disk.yandex.ru/d/FKL7W47_0u2tJQ
+
 - [Kafka vs clickhouse,mongo and mysql]()
 - [Spark в бигтехе]()
 - [Iceberg]()
