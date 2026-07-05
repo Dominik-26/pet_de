@@ -8,7 +8,7 @@
 
 Открываешь любую папку (хоть рабочий стол), открываешь через правую клавишу терминал, в нем вставляешь:
 
-`git clone https://github.com/kamiloid11/de1.git`
+`git clone https://github.com/ArtemPodvalnyi/DE_Mentoring_Course/tree/main/Training
 
 ❗❗❗ Перед тем как пользоваться, обязательно установи JAR необходимый для работы Spark'a и корректного запуска docker-compose, положи его в spark/jars/: (весит 300мб+, поэтому гитхаб не дает его загрузить в репо)
 
